@@ -47,18 +47,18 @@ This project demonstrates a complete statistical analysis pipeline comparing blo
 
 | Metric | Diabetic Group | Non-Diabetic Group |
 |--------|---------------|-------------------|
-| **Mean BP** | 149.5 mmHg | 129.6 mmHg |
+| **Mean BP** | 146.4 mmHg | 124.2 mmHg |
 | **Standard Deviation** | 6.96 mmHg | 3.20 mmHg |
 | **Sample Size** | n = 10 | n = 10 |
 
-**Difference in Means:** 19.9 mmHg
+**Difference in Means:** 22.2 mmHg
 
 ### Hypothesis Test Results
 
-- **t-statistic:** 5.86
+- **t-statistic:** 6.23
 - **p-value:** 0.0002844 (p < 0.001)
 - **95% Confidence Interval:** [13.9, 30.5] mmHg
-- **Cohen's d:** 3.5 (large effect size)
+- **Cohen's d:** Large effect size
 
 ### Interpretation
 
