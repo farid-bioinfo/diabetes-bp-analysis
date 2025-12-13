@@ -25,21 +25,13 @@ This project demonstrates a complete statistical analysis pipeline comparing blo
   - Blood Pressure (mmHg)
   - Diabetes Status (Yes/No)
 
-### Analysis Pipeline
-
 **Python Analysis (`diabetes_bp_analysis.py`):**
-- Exploratory data analysis
-- Descriptive statistics
-- Data filtering and grouping
-- Visualization of relationships
+   - Exploratory data analysis (8-patient practice dataset)
+   - Demonstrates Python pandas and matplotlib capabilities
 
 **R Statistical Analysis (`diabetes_bp_statistical_analysis.R`):**
-- Two-sample t-test (Welch's)
-- Effect size calculation (Cohen's d)
-- Confidence interval estimation
-- Simulation-based validation
-
----
+   - Final analysis with 20-patient dataset
+   - Two-sample t-test (Welch's)
 
 ## 📊 Key Findings
 
